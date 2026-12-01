@@ -1,0 +1,1 @@
+{"text": "The initial weight is 8\u202flb.  \nIncreasing it by 50\u202f% adds \\(0.5 \\times 8 = 4\\)\u202flb, giving \\(8 + 4 = 12\\)\u202flb.  \nSince 12\u202flb is too heavy, he uses a weight two pounds lighter: \\(12 - 2 = 10\\)\u202flb.\n\n**Final answer: 10**", "usage": {"prompt_tokens": 596, "completion_tokens": 177, "finish": "stop"}}
