@@ -1,0 +1,1 @@
+{"text": "The reasoning given by the peers is correct:\n\n- Brett\u2019s current age = 14.  \n- In four years, Angela\u2019s age will be three times Brett\u2019s **current** age: \\(3 \\times 14 = 42\\).  \n- Therefore Angela\u2019s present age = \\(42 - 4 = 38\\).\n\n**Final answer: 38**", "usage": {"prompt_tokens": 835, "completion_tokens": 200, "finish": "stop"}}
