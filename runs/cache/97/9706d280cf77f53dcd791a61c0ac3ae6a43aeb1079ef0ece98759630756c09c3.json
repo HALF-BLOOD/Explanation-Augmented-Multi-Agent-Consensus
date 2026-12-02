@@ -1,0 +1,1 @@
+{"text": "The calculations are correct:  \n\n- Weekly eggs: \\(252 \\times 7 = 1{,}764\\)  \n- Dozens per week: \\(1{,}764 \\div 12 = 147\\)  \n- Revenue: \\(147 \\times \\$2 = \\$294\\)\n\n**Final answer: 294**", "usage": {"prompt_tokens": 619, "completion_tokens": 258, "finish": "stop"}}
