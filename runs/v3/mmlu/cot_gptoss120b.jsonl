@@ -96,3 +96,4 @@
 {"system": "cot_gptoss120b", "id": "mmlu-0095", "answer": "C", "signal": 0.5, "tokens": {"prompt": 218, "completion": 333}, "raw": "Final answer: C", "correct": true, "gold": "C", "dataset": "mmlu", "at": "2026-12-03T07:04:23Z"}
 {"system": "cot_gptoss120b", "id": "mmlu-0096", "answer": "C", "signal": 0.5, "tokens": {"prompt": 180, "completion": 694}, "raw": "Final answer: C", "correct": false, "gold": "A", "dataset": "mmlu", "at": "2026-12-03T07:13:41Z"}
 {"system": "cot_gptoss120b", "id": "mmlu-0097", "answer": "A", "signal": 0.5, "tokens": {"prompt": 381, "completion": 632}, "raw": "Final answer: A", "correct": true, "gold": "A", "dataset": "mmlu", "at": "2026-12-03T07:23:10Z"}
+{"system": "cot_gptoss120b", "id": "mmlu-0098", "answer": "A", "signal": 0.5, "tokens": {"prompt": 368, "completion": 252}, "raw": "Final answer: A", "correct": true, "gold": "A", "dataset": "mmlu", "at": "2026-12-03T07:31:48Z"}
