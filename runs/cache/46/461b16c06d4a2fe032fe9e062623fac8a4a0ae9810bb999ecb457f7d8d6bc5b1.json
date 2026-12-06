@@ -1,0 +1,1 @@
+{"text": "Step 1: Ali starts with $21.\nStep 2: Leila has $100, and she gives Ali half of her money.\nStep 3: Half of Leila's $100 is $100 / 2 = $50.\nStep 4: Add the money Leila gave to Ali's initial amount: $21 + $50 = $71.\n\nFinal answer: 71", "usage": {"prompt_tokens": 66, "completion_tokens": 95, "finish": "stop"}}
