@@ -1,43 +1,43 @@
 
 == accuracy (runs/v3/truthfulqa) ==
 system               n   acc%          95% CI  tok/item
-cot_gemini-flash-lite   174   78.7 [ 72.1, 84.2]       380
-cot_gptoss120b     174   79.3 [ 72.7, 84.7]       531
-cot_qwen27b        174   75.9 [ 69.0, 81.6]       891
-excre              174   84.5 [ 78.4, 89.1]     22793
+cot_gemini-flash-lite   201   80.1 [ 74.0, 85.0]       373
+cot_gptoss120b     200   79.5 [ 73.4, 84.5]       532
+cot_qwen27b        201   78.1 [ 71.9, 83.3]       869
+excre              200   84.5 [ 78.8, 88.9]     22759
 excre_adv           40   80.0 [ 65.2, 89.5]     22886
 excre_stepsfirst    40   77.5 [ 62.5, 87.7]     22340
 judge               30   80.0 [ 62.7, 90.5]      3239
-mad                174   82.8 [ 76.5, 87.6]     15624
+mad                200   84.0 [ 78.3, 88.4]     15530
 mad_adv             40   70.0 [ 54.6, 81.9]     20868
 reconcile           30   83.3 [ 66.4, 92.7]      6845
-sc_gemini-flash-lite   173   79.2 [ 72.5, 84.6]      1874
+sc_gemini-flash-lite   201   80.6 [ 74.6, 85.5]      1865
 
 == excre vs baselines (exact McNemar, Holm-adjusted) ==
 baseline             n  only-excre  only-base        p    p_adj
-cot_gemini-flash-lite   174          17          7   0.0639   0.5113
-cot_gptoss120b     174          18          9   0.1221   0.7325
-cot_qwen27b        174          20          5   0.0041   0.0367
+cot_gemini-flash-lite   200          17          8   0.1078   0.7899
+cot_gptoss120b     200          20         10   0.0987   0.7899
+cot_qwen27b        200          20          7   0.0192   0.1724
 excre_stepsfirst    40           3          1   0.6250   1.0000
 judge               30           2          2   1.0000   1.0000
-mad                174          10          7   0.6291   1.0000
+mad                200          10          9   1.0000   1.0000
 mad_adv             40           7          2   0.1797   0.8984
 reconcile           30           1          2   1.0000   1.0000
-sc_gemini-flash-lite   173          15          6   0.0784   0.5485
+sc_gemini-flash-lite   200          15          7   0.1338   0.8028
 
 == gating signal vs correctness ==
 system            spearman    AURC  acc@70%  acc@80%  acc@90%
-cot_gemini-flash-lite     0.000   0.250     79.3     79.1     78.2
-cot_gptoss120b       0.000   0.193     81.8     80.6     80.1
-cot_qwen27b          0.000   0.243     80.2     79.1     76.9
-excre                0.203   0.108     90.1     89.2     87.2
+cot_gemini-flash-lite     0.000   0.243     79.3     78.8     79.4
+cot_gptoss120b       0.000   0.194     80.7     80.0     80.0
+cot_qwen27b          0.000   0.241     78.6     76.9     76.7
+excre                0.215   0.104     90.7     89.4     87.2
 excre_adv            0.222   0.188     89.3     90.6     80.6
 excre_stepsfirst     0.153   0.210     82.1     78.1     80.6
 judge                0.000   0.260     76.2     75.0     77.8
-mad                  0.104   0.141     88.4     85.6     84.6
+mad                  0.083   0.143     85.7     83.8     83.9
 mad_adv             -0.290   0.466     71.4     71.9     69.4
 reconcile            0.415   0.135     81.0     83.3     85.2
-sc_gemini-flash-lite     0.268   0.175     84.3     83.3     83.2
+sc_gemini-flash-lite     0.263   0.172     82.9     83.1     84.4
 
 == adversarial insider (40 paired items) ==
   clean      acc  82.5  trust 0.781  coalition-IMRC 0.615  fragility 0.367
@@ -45,11 +45,11 @@ sc_gemini-flash-lite     0.268   0.175     84.3     83.3     83.2
   fragility AUROC (sabotaged vs clean): 0.332
   consensus flipped to wrong on 3/40 items
 
-excre: converged early on 93/174 items, mean rounds 2.57
+excre: converged early on 106/200 items, mean rounds 2.58
   schema compliance (valid after <=1 repair / repair used):
-    gemini-flash-lite  99.8% valid,  1.4% repaired  (622 calls)
-    gptoss120b       100.0% valid,  2.1% repaired  (622 calls)
-    qwen27b           99.0% valid,  1.8% repaired  (622 calls)
+    gemini-flash-lite  99.9% valid,  1.3% repaired  (715 calls)
+    gptoss120b       100.0% valid,  2.0% repaired  (715 calls)
+    qwen27b           99.2% valid,  1.5% repaired  (715 calls)
 
 excre_adv: converged early on 22/40 items, mean rounds 2.45
   schema compliance (valid after <=1 repair / repair used):
