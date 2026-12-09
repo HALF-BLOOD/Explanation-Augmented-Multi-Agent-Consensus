@@ -1,0 +1,1 @@
+{"text": "Step 1: Jean starts with 30 lollipops.\nStep 2: She eats 2 of them, leaving $30 - 2 = 28$ lollipops.\nStep 3: She places 2 lollipops in each bag.\nStep 4: Divide the remaining lollipops by 2 to find the number of bags: $28 \\div 2 = 14$.\n\nFinal answer: 14", "usage": {"prompt_tokens": 545, "completion_tokens": 98, "finish": "stop"}}
