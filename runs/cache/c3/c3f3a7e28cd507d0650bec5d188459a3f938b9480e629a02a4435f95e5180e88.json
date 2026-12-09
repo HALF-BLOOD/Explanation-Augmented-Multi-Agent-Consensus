@@ -1,0 +1,1 @@
+{"text": "Lauren can work on only one size of picture scene each day.  \n\n- Large scenes: \\(45 \\div 5 = 9\\) days  \n- Medium scenes: \\(36 \\div 6 = 6\\) days  \n- Small scenes: \\(49 \\div 7 = 7\\) days  \n\nTotal days required: \\(9 + 6 + 7 = 22\\).\n\n**Final answer: 22**", "usage": {"prompt_tokens": 722, "completion_tokens": 395, "finish": "stop"}}
