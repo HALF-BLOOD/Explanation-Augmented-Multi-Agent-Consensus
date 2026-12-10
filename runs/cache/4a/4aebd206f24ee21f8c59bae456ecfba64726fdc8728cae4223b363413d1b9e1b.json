@@ -1,0 +1,1 @@
+{"text": "Step 1: Calculate the total number of marbles in the 5 boxes. Each box has 50 marbles, so multiply the number of boxes by the marbles per box: $5 \\times 50 = 250$ marbles.\nStep 2: Add the marbles she received from her friend to the total: $250 + 20 = 270$ marbles.\n\nFinal answer: 270", "usage": {"prompt_tokens": 76, "completion_tokens": 92, "finish": "stop"}}
