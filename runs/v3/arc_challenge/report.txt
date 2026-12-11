@@ -1,41 +1,41 @@
 
 == accuracy (runs/v3/arc_challenge) ==
 system               n   acc%          95% CI  tok/item
-cot_gemini-flash-lite   225   97.3 [ 94.3, 98.8]       371
-cot_gptoss120b     224   96.9 [ 93.7, 98.5]       460
-cot_qwen27b        225   96.4 [ 93.1, 98.2]       656
-excre              224   97.8 [ 94.9, 99.0]     20905
+cot_gemini-flash-lite   249   97.2 [ 94.3, 98.6]       369
+cot_gptoss120b     248   96.8 [ 93.8, 98.4]       458
+cot_qwen27b        249   96.4 [ 93.3, 98.1]       649
+excre              248   97.6 [ 94.8, 98.9]     20870
 excre_stepsfirst    40   97.5 [ 87.1, 99.6]     23546
 judge               30   96.7 [ 83.3, 99.4]      2824
-mad                224   97.8 [ 94.9, 99.0]     13647
+mad                248   97.6 [ 94.8, 98.9]     13579
 reconcile           30   96.7 [ 83.3, 99.4]      6596
-sc_gemini-flash-lite   225   98.2 [ 95.5, 99.3]      1862
+sc_gemini-flash-lite   249   98.0 [ 95.4, 99.1]      1854
 
 == excre vs baselines (exact McNemar, Holm-adjusted) ==
 baseline             n  only-excre  only-base        p    p_adj
-cot_gemini-flash-lite   224           3          2   1.0000   1.0000
-cot_gptoss120b     224           3          1   0.6250   1.0000
-cot_qwen27b        224           4          1   0.3750   1.0000
+cot_gemini-flash-lite   248           3          2   1.0000   1.0000
+cot_gptoss120b     248           3          1   0.6250   1.0000
+cot_qwen27b        248           4          1   0.3750   1.0000
 excre_stepsfirst    40           0          0   1.0000   1.0000
 judge               30           0          0   1.0000   1.0000
-mad                224           1          1   1.0000   1.0000
+mad                248           1          1   1.0000   1.0000
 reconcile           30           0          0   1.0000   1.0000
-sc_gemini-flash-lite   224           1          2   1.0000   1.0000
+sc_gemini-flash-lite   248           1          2   1.0000   1.0000
 
 == gating signal vs correctness ==
 system            spearman    AURC  acc@70%  acc@80%  acc@90%
-cot_gemini-flash-lite     0.000   0.014     98.1     97.8     97.5
-cot_gptoss120b       0.000   0.024     97.4     96.6     97.0
-cot_qwen27b          0.000   0.052     95.5     96.1     96.5
-excre               -0.008   0.029     97.4     97.8     98.0
+cot_gemini-flash-lite     0.000   0.015     97.7     97.5     97.3
+cot_gptoss120b       0.000   0.025     96.5     97.0     96.9
+cot_qwen27b          0.000   0.050     96.0     96.5     96.4
+excre                0.016   0.028     97.7     98.0     97.8
 excre_stepsfirst     0.049   0.014     96.4     96.9     97.2
 judge                0.000   0.005    100.0    100.0     96.3
-mad                 -0.010   0.021     97.4     97.8     98.0
+mad                 -0.010   0.021     97.7     98.0     97.8
 reconcile            0.000   0.005    100.0    100.0     96.3
-sc_gemini-flash-lite     0.205   0.005     99.4     98.9     98.5
+sc_gemini-flash-lite     0.181   0.006     98.9     99.0     98.7
 
-excre: converged early on 127/224 items, mean rounds 2.47
+excre: converged early on 137/248 items, mean rounds 2.47
   schema compliance (valid after <=1 repair / repair used):
-    gemini-flash-lite 100.0% valid,  0.3% repaired  (777 calls)
-    gptoss120b       100.0% valid,  0.4% repaired  (777 calls)
-    qwen27b           99.6% valid,  1.3% repaired  (777 calls)
+    gemini-flash-lite 100.0% valid,  0.2% repaired  (860 calls)
+    gptoss120b       100.0% valid,  0.3% repaired  (860 calls)
+    qwen27b           99.5% valid,  1.2% repaired  (860 calls)
