@@ -1,0 +1,1 @@
+{"text": "The calculation is straightforward:\n\n1. Sum the four scores: \\(100 + 100 + 100 + 80 = 380\\).\n2. Divide by the number of tests: \\(\\frac{380}{4} = 95\\).\n\nAll peer solutions arrive at the same result, confirming the correctness of the computation.\n\n**Final answer: 95**", "usage": {"prompt_tokens": 543, "completion_tokens": 121, "finish": "stop"}}

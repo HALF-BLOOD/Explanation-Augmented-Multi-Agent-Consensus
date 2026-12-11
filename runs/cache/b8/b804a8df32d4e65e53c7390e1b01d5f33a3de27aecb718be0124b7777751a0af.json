@@ -1,0 +1,1 @@
+{"text": "Cynthia needs one serving each night for 60 nights, so she requires  \n\n\\[\n\\frac{60\\text{ servings}}{15\\text{ servings/carton}} = 4\\text{ cartons}.\n\\]\n\nEach carton costs \\$4.00, thus the total cost is  \n\n\\[\n4 \\times \\$4.00 = \\$16.00.\n\\]\n\nFinal answer: 16", "usage": {"prompt_tokens": 162, "completion_tokens": 207, "finish": "stop"}}
